@@ -66,8 +66,6 @@ Ali, Reza, Hassan, Mahdi
 2. برنامه Lucky Bat را اجرا کنید.
 3. یکی از بخش‌ها را انتخاب کنید.
 4. اجازه دهید Lucky Bat برایتان تصمیم بگیرد[ دانلود](https://github.com/orca687/Lucky-Bat/releases/download/v.1.0.0/main.exe)
-برای اجرای نسخه اجرایی برنامه نیازی به نصب Python ندارید.
-
 
 ## 👨‍💻 Developer
 
