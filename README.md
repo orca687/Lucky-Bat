@@ -28,6 +28,7 @@ Lucky Bat will randomly choose one of these names.
 2. Run Lucky Bat.
 3. Choose either File or Text .
 4. Let Lucky Bat make the choice!
+[ Download Lucky Bat (Windows)](https://github.com/orca687/Lucky-Bat/releases/download/v.1.0.0/main.exe)
 
 No Python installation is required to run the executable version.
 
@@ -65,7 +66,7 @@ Ali, Reza, Hassan, Mahdi
 2. برنامه Lucky Bat را اجرا کنید.
 3. یکی از بخش‌ها را انتخاب کنید.
 4. اجازه دهید Lucky Bat برایتان تصمیم بگیرد!
-
+[ دانلود](https://github.com/orca687/Lucky-Bat/releases/download/v.1.0.0/main.exe)
 برای اجرای نسخه اجرایی برنامه نیازی به نصب Python ندارید.
 
 
